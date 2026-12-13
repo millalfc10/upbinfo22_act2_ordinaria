@@ -1,0 +1,5 @@
+run:
+	python main.py --benchmark
+
+single:
+	python main.py data/instancia_N10.json
